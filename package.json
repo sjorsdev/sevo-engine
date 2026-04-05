@@ -1,0 +1,32 @@
+{
+  "name": "sevo-engine",
+  "version": "1.0.0",
+  "description": "SEVO evolution engine — graph store, runner, scorer, mutator, selector",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["sevo", "evolution", "agents", "self-evolving"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjorsdev/sevo-engine.git"
+  },
+  "dependencies": {
+    "sevo-score": "^1.2.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^22.0.0"
+  }
+}
